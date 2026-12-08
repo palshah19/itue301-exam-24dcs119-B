@@ -1,0 +1,1 @@
+import{j as e}from"./index-CSq9YwXc.js";function t(){return e.jsxs("main",{className:"page",children:[e.jsx("h1",{children:"Doctor panel"}),e.jsx("p",{children:"Status updates for today's patients will appear here."})]})}export{t as default};
